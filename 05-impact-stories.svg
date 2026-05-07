@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" width="595" height="842">
+  <title>Funtoco FY2025 Impact Report — 05 Impact Stories Chapter Background</title>
+  <desc>White #fcfcfc / Colorful diagonal bands at 10-15% opacity / Lower portion clean / Prism diversity</desc>
+
+  <defs>
+    <clipPath id="page-05">
+      <rect width="595" height="842"/>
+    </clipPath>
+    <!-- Feather each band using a linear gradient mask effect via per-rect opacity -->
+  </defs>
+
+  <!-- Base: white -->
+  <rect width="595" height="842" fill="#fcfcfc"/>
+
+  <!-- Diagonal color bands (all at gentle angles, overlapping, low opacity) -->
+  <!-- Navy Blue band: #2937A0 -->
+  <rect x="-200" y="-100" width="80" height="1200"
+        fill="#2937A0" opacity="0.10"
+        transform="rotate(-55 300 400)" clip-path="url(#page-05)"/>
+
+  <!-- Warm Yellow band: #FFD338 -->
+  <rect x="-100" y="-100" width="70" height="1200"
+        fill="#FFD338" opacity="0.12"
+        transform="rotate(-55 300 400)" clip-path="url(#page-05)"/>
+
+  <!-- Soft Coral Pink band: #E57E7E -->
+  <rect x="0" y="-100" width="65" height="1200"
+        fill="#E57E7E" opacity="0.10"
+        transform="rotate(-55 300 400)" clip-path="url(#page-05)"/>
+
+  <!-- Forest Green band: #2A9854 -->
+  <rect x="100" y="-100" width="72" height="1200"
+        fill="#2A9854" opacity="0.10"
+        transform="rotate(-55 300 400)" clip-path="url(#page-05)"/>
+
+  <!-- Sky Blue band: #2DA2CB -->
+  <rect x="200" y="-100" width="68" height="1200"
+        fill="#2DA2CB" opacity="0.10"
+        transform="rotate(-55 300 400)" clip-path="url(#page-05)"/>
+
+  <!-- Warm Orange band: #FF9E38 -->
+  <rect x="300" y="-100" width="75" height="1200"
+        fill="#FF9E38" opacity="0.10"
+        transform="rotate(-55 300 400)" clip-path="url(#page-05)"/>
+
+  <!-- Second pass bands (slightly offset angle for richness) -->
+  <rect x="-150" y="-200" width="55" height="1300"
+        fill="#2937A0" opacity="0.06"
+        transform="rotate(-52 300 400)" clip-path="url(#page-05)"/>
+  <rect x="50" y="-200" width="50" height="1300"
+        fill="#2A9854" opacity="0.06"
+        transform="rotate(-52 300 400)" clip-path="url(#page-05)"/>
+  <rect x="250" y="-200" width="55" height="1300"
+        fill="#E57E7E" opacity="0.06"
+        transform="rotate(-52 300 400)" clip-path="url(#page-05)"/>
+
+  <!-- Lower portion: white fade to keep it clean for text -->
+  <rect x="0" y="560" width="595" height="282"
+        fill="url(#lower-fade)" clip-path="url(#page-05)"/>
+
+  <!-- Clean lower white overlay -->
+  <defs>
+    <linearGradient id="lower-fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcfcfc" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#fcfcfc" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="540" width="595" height="302" fill="url(#lower-fade)"/>
+</svg>

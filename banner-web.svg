@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 200" width="1920" height="200">
+  <title>Funtoco FY2025 Impact Report — Web Section Divider Banner</title>
+  <desc>White #fcfcfc / Diagonal hairline grid 34.5deg 3% opacity / Center horizontal rule / Small triangle</desc>
+
+  <defs>
+    <!-- Diagonal hairline grid at 34.5 degrees -->
+    <pattern id="diag-banner" x="0" y="0" width="28" height="28"
+             patternUnits="userSpaceOnUse" patternTransform="rotate(34.5 960 100)">
+      <line x1="0" y1="0" x2="0" y2="28" stroke="#010101" stroke-width="0.25"/>
+    </pattern>
+    <clipPath id="banner-clip">
+      <rect width="1920" height="200"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base: pure white -->
+  <rect width="1920" height="200" fill="#fcfcfc"/>
+
+  <!-- Diagonal hairline grid at 3% opacity — barely visible -->
+  <rect width="1920" height="200" fill="url(#diag-banner)" opacity="0.03" clip-path="url(#banner-clip)"/>
+
+  <!-- Single horizontal rule at center: #dedede, 0.5px -->
+  <line x1="0" y1="100" x2="1920" y2="100" stroke="#dedede" stroke-width="0.5"/>
+
+  <!-- Small isosceles triangle outline at bottom-left: 40px height, peak pointing right -->
+  <!-- Triangle: left base at (60, 160) to (60, 200), peak at (100, 180) -->
+  <polygon points="60,158 60,198 102,178"
+           fill="none" stroke="#dedede" stroke-width="0.7"/>
+</svg>

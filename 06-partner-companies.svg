@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" width="595" height="842">
+  <title>Funtoco FY2025 Impact Report — 06 Partner Companies Chapter Background</title>
+  <desc>White / Pale green wash top 40% / Sparse green horizontal lines / Geometric leaf shapes right side</desc>
+
+  <defs>
+    <!-- Pale green wash gradient from top -->
+    <linearGradient id="green-wash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A9854" stop-opacity="0.08"/>
+      <stop offset="40%" stop-color="#2A9854" stop-opacity="0.03"/>
+      <stop offset="60%" stop-color="#2A9854" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="page-06">
+      <rect width="595" height="842"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base: white -->
+  <rect width="595" height="842" fill="#ffffff"/>
+
+  <!-- Pale green wash covering top 40% fading to white -->
+  <rect width="595" height="842" fill="url(#green-wash)"/>
+
+  <!-- Sparse horizontal green lines (3-4 lines only) at 30% opacity -->
+  <line x1="0" y1="120" x2="595" y2="120" stroke="#2A9854" stroke-width="0.5" opacity="0.30"/>
+  <line x1="0" y1="220" x2="595" y2="220" stroke="#2A9854" stroke-width="0.4" opacity="0.22"/>
+  <line x1="0" y1="310" x2="595" y2="310" stroke="#2A9854" stroke-width="0.35" opacity="0.18"/>
+  <line x1="0" y1="400" x2="595" y2="400" stroke="#2A9854" stroke-width="0.3" opacity="0.12"/>
+
+  <!-- Abstract geometric leaf/plant shapes on right side at 6% opacity -->
+  <!-- Leaf 1: elongated diamond -->
+  <ellipse cx="520" cy="180" rx="12" ry="40"
+           fill="#2A9854" opacity="0.06" transform="rotate(-20 520 180)" clip-path="url(#page-06)"/>
+  <!-- Leaf 2 -->
+  <ellipse cx="555" cy="130" rx="8" ry="30"
+           fill="#2A9854" opacity="0.06" transform="rotate(10 555 130)" clip-path="url(#page-06)"/>
+  <!-- Leaf 3 -->
+  <ellipse cx="500" cy="240" rx="10" ry="35"
+           fill="#2A9854" opacity="0.05" transform="rotate(-35 500 240)" clip-path="url(#page-06)"/>
+  <!-- Leaf 4 (larger, background) -->
+  <ellipse cx="545" cy="280" rx="18" ry="55"
+           fill="#2A9854" opacity="0.04" transform="rotate(15 545 280)" clip-path="url(#page-06)"/>
+  <!-- Leaf stems (thin lines) -->
+  <line x1="520" y1="220" x2="520" y2="320" stroke="#2A9854" stroke-width="0.5" opacity="0.08"/>
+  <line x1="555" y1="160" x2="540" y2="320" stroke="#2A9854" stroke-width="0.4" opacity="0.06"/>
+
+  <!-- Subtle vertical accent line on left side -->
+  <line x1="40" y1="0" x2="40" y2="842" stroke="#2A9854" stroke-width="0.3" opacity="0.12"/>
+</svg>

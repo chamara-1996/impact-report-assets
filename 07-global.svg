@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" width="595" height="842">
+  <title>Funtoco FY2025 Impact Report — 07 Global / International Bonds Chapter Background</title>
+  <desc>Light blue-grey / Faint world map landmasses / Arc connection lines / Glowing dots Japan + SE Asia</desc>
+
+  <defs>
+    <clipPath id="page-07">
+      <rect width="595" height="842"/>
+    </clipPath>
+    <!-- Glow for dot markers -->
+    <radialGradient id="japan-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#2DA2CB" stop-opacity="0.6"/>
+      <stop offset="40%" stop-color="#2DA2CB" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#2DA2CB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sea-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#2DA2CB" stop-opacity="0.5"/>
+      <stop offset="40%" stop-color="#2DA2CB" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#2DA2CB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base: very light blue-grey -->
+  <rect width="595" height="842" fill="#f0f3f5"/>
+
+  <!-- === Simplified world map landmass silhouettes at 6% opacity === -->
+  <!-- Asia mainland (simplified) -->
+  <path d="M 280 140 C 320 120, 380 115, 420 130 C 460 145, 490 140, 510 155
+           C 530 170, 525 190, 510 200 C 495 210, 480 205, 465 215
+           C 450 225, 455 245, 440 250 C 420 255, 395 240, 380 250
+           C 360 260, 355 280, 340 285 C 320 290, 300 275, 290 260
+           C 275 240, 270 215, 275 190 C 278 165, 275 155, 280 140 Z"
+        fill="#2DA2CB" opacity="0.06" clip-path="url(#page-07)"/>
+
+  <!-- Japanese archipelago (simplified blobs) -->
+  <!-- Honshu -->
+  <ellipse cx="460" cy="205" rx="28" ry="9" fill="#2DA2CB" opacity="0.06"
+           transform="rotate(-30 460 205)" clip-path="url(#page-07)"/>
+  <!-- Kyushu -->
+  <ellipse cx="435" cy="228" rx="10" ry="7" fill="#2DA2CB" opacity="0.06" clip-path="url(#page-07)"/>
+  <!-- Hokkaido -->
+  <ellipse cx="465" cy="185" rx="14" ry="8" fill="#2DA2CB" opacity="0.05"
+           transform="rotate(-15 465 185)" clip-path="url(#page-07)"/>
+
+  <!-- Southeast Asia (simplified: Vietnam, Thailand, Myanmar, Philippines) -->
+  <!-- Indochina peninsula -->
+  <path d="M 340 285 C 350 300, 355 320, 348 340 C 342 360, 335 370, 340 385
+           C 345 400, 355 405, 345 420 C 335 435, 320 425, 315 410
+           C 308 390, 312 370, 318 350 C 325 325, 330 305, 340 285 Z"
+        fill="#2DA2CB" opacity="0.06" clip-path="url(#page-07)"/>
+
+  <!-- Myanmar (slightly to the left) -->
+  <ellipse cx="315" cy="305" rx="14" ry="30" fill="#2DA2CB" opacity="0.05"
+           transform="rotate(-5 315 305)" clip-path="url(#page-07)"/>
+
+  <!-- Philippines (islands) -->
+  <ellipse cx="420" cy="310" rx="8" ry="18" fill="#2DA2CB" opacity="0.05"
+           transform="rotate(-10 420 310)" clip-path="url(#page-07)"/>
+  <ellipse cx="430" cy="335" rx="6" ry="14" fill="#2DA2CB" opacity="0.04" clip-path="url(#page-07)"/>
+
+  <!-- Korea (simplified) -->
+  <ellipse cx="445" cy="192" rx="7" ry="14" fill="#2DA2CB" opacity="0.06"
+           transform="rotate(-10 445 192)" clip-path="url(#page-07)"/>
+
+  <!-- === Arc connection lines in sky blue === -->
+  <!-- Japan to Myanmar arc -->
+  <path d="M 460 205 C 430 180, 370 230, 315 305"
+        fill="none" stroke="#2DA2CB" stroke-width="0.8" opacity="0.12" clip-path="url(#page-07)"/>
+  <!-- Japan to Vietnam arc -->
+  <path d="M 455 215 C 420 200, 380 260, 350 330"
+        fill="none" stroke="#2DA2CB" stroke-width="0.7" opacity="0.10" clip-path="url(#page-07)"/>
+  <!-- Japan to Philippines arc -->
+  <path d="M 445 225 C 440 260, 435 285, 425 310"
+        fill="none" stroke="#2DA2CB" stroke-width="0.6" opacity="0.10" clip-path="url(#page-07)"/>
+  <!-- Japan to Indonesia (off-map, arc going south) -->
+  <path d="M 450 228 C 430 300, 400 380, 370 450"
+        fill="none" stroke="#2DA2CB" stroke-width="0.5" opacity="0.08" clip-path="url(#page-07)"/>
+
+  <!-- === Glowing dot markers === -->
+  <!-- Japan dot -->
+  <circle cx="456" cy="210" r="16" fill="url(#japan-glow)"/>
+  <circle cx="456" cy="210" r="3" fill="#ffffff" opacity="0.90"/>
+  <circle cx="456" cy="210" r="1.5" fill="#2DA2CB" opacity="0.80"/>
+
+  <!-- Myanmar/SE Asia dot -->
+  <circle cx="318" cy="300" r="12" fill="url(#sea-glow)"/>
+  <circle cx="318" cy="300" r="2.5" fill="#ffffff" opacity="0.85"/>
+  <circle cx="318" cy="300" r="1.2" fill="#2DA2CB" opacity="0.70"/>
+
+  <!-- Vietnam dot -->
+  <circle cx="348" cy="335" r="10" fill="url(#sea-glow)"/>
+  <circle cx="348" cy="335" r="2" fill="#ffffff" opacity="0.80"/>
+
+  <!-- Philippines dot -->
+  <circle cx="422" cy="310" r="9" fill="url(#sea-glow)"/>
+  <circle cx="422" cy="310" r="1.8" fill="#ffffff" opacity="0.75"/>
+
+  <!-- Subtle horizontal line -->
+  <line x1="0" y1="500" x2="595" y2="500" stroke="#2DA2CB" stroke-width="0.3" opacity="0.12"/>
+</svg>

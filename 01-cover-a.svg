@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" width="595" height="842">
+  <title>Funtoco FY2025 Impact Report — 01 Cover Background (Prompt A: Minimal Geometric)</title>
+  <desc>Black #010101 / Diagonal grid 34.5deg / Triangle outline / Silver-ratio line / Registration marks</desc>
+
+  <defs>
+    <pattern id="diag-grid-a" x="0" y="0" width="28" height="28"
+             patternUnits="userSpaceOnUse" patternTransform="rotate(34.5 297 421)">
+      <line x1="0" y1="0" x2="0" y2="28" stroke="#fcfcfc" stroke-width="0.3"/>
+    </pattern>
+    <clipPath id="page-a">
+      <rect width="595" height="842"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base: Funtoco Black -->
+  <rect width="595" height="842" fill="#010101"/>
+
+  <!-- Diagonal grid (8% opacity) -->
+  <rect width="595" height="842" fill="url(#diag-grid-a)" opacity="0.08" clip-path="url(#page-a)"/>
+
+  <!-- Primary triangle outline: peak at center-top, base spanning full width -->
+  <!-- Peak at (297, 80), base corners (-10, 842) and (605, 842) -->
+  <polygon points="297,80 -10,842 605,842"
+           fill="none" stroke="#fcfcfc" stroke-width="0.8" opacity="0.20"
+           clip-path="url(#page-a)"/>
+
+  <!-- Faint fill of primary triangle -->
+  <polygon points="297,80 -10,842 605,842"
+           fill="#fcfcfc" opacity="0.015" clip-path="url(#page-a)"/>
+
+  <!-- Nested second triangle (inside, 10% opacity) -->
+  <polygon points="297,200 70,842 524,842"
+           fill="none" stroke="#fcfcfc" stroke-width="0.5" opacity="0.10"
+           clip-path="url(#page-a)"/>
+
+  <!-- Silver-ratio horizontal hairline: y ≈ 595 (A4 width = silver ratio of height) -->
+  <line x1="0" y1="595" x2="595" y2="595" stroke="#fcfcfc" stroke-width="0.5" opacity="0.15"/>
+
+  <!-- Registration corner marks — L-shaped, top-left -->
+  <line x1="24" y1="24" x2="60" y2="24" stroke="#fcfcfc" stroke-width="0.8" opacity="0.30"/>
+  <line x1="24" y1="24" x2="24" y2="60" stroke="#fcfcfc" stroke-width="0.8" opacity="0.30"/>
+
+  <!-- Registration corner marks — bottom-right -->
+  <line x1="571" y1="818" x2="535" y2="818" stroke="#fcfcfc" stroke-width="0.8" opacity="0.30"/>
+  <line x1="571" y1="818" x2="571" y2="782" stroke="#fcfcfc" stroke-width="0.8" opacity="0.30"/>
+
+  <!-- Peak accent dot -->
+  <circle cx="297" cy="80" r="1.2" fill="#fcfcfc" opacity="0.40"/>
+</svg>

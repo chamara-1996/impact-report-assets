@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" width="595" height="842">
+  <title>Funtoco FY2025 Impact Report — 09 Next 10 Years Chapter Background</title>
+  <desc>White / Bold diagonal red band #CB2C2C 40% opacity / White noise grain / Direction arrow</desc>
+
+  <defs>
+    <!-- Subtle noise/grain filter -->
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="grey-noise"/>
+      <feBlend in="SourceGraphic" in2="grey-noise" mode="overlay" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <clipPath id="page-09">
+      <rect width="595" height="842"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base: white -->
+  <rect width="595" height="842" fill="#ffffff"/>
+
+  <!-- Very subtle noise texture overlay -->
+  <rect width="595" height="842" fill="#f8f8f8" opacity="0.3" filter="url(#grain)"/>
+
+  <!-- Bold diagonal red band: from lower-left to upper-right, 40% opacity, ~80px wide -->
+  <!-- Band centerline: from (-40, 842) to (635, -40) roughly — steep diagonal crossing page -->
+  <!-- Using a thick rotated rectangle for the band -->
+  <!-- Rotate around center of page (297, 421) -->
+  <!-- Band width = 80px, length long enough to cross the page -->
+  <rect x="-100" y="381" width="1200" height="80"
+        fill="#CB2C2C" opacity="0.40"
+        transform="rotate(-38 297 421)" clip-path="url(#page-09)"/>
+
+  <!-- Direction arrow (large diagonal arrow shape) at 8% opacity upper-right -->
+  <!-- Arrow pointing upper-right -->
+  <!-- Arrowhead -->
+  <polygon points="540,60 510,80 520,70 490,95 500,85 460,105 520,70 510,80"
+           fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.08" clip-path="url(#page-09)"/>
+  <!-- Simplified: a diagonal line with arrowhead -->
+  <line x1="480" y1="130" x2="555" y2="55"
+        stroke="#ffffff" stroke-width="1.0" opacity="0.08" clip-path="url(#page-09)"/>
+  <!-- Arrowhead triangle -->
+  <polygon points="555,55 535,68 543,62 530,78"
+           fill="#ffffff" opacity="0.08" clip-path="url(#page-09)"/>
+  <polygon points="555,55 530,56 543,62 543,75"
+           fill="#ffffff" opacity="0.08" clip-path="url(#page-09)"/>
+
+  <!-- Clean arrowhead approach: filled triangle at top-right -->
+  <polygon points="558,52 538,72 558,68"
+           fill="#ffffff" opacity="0.08" clip-path="url(#page-09)"/>
+  <line x1="478" y1="132" x2="558" y2="52"
+        stroke="#ffffff" stroke-width="0.8" opacity="0.08" clip-path="url(#page-09)"/>
+
+  <!-- Thin horizontal line accent (lower) -->
+  <line x1="0" y1="720" x2="595" y2="720" stroke="#CB2C2C" stroke-width="0.4" opacity="0.15"/>
+</svg>

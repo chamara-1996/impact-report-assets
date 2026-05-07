@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" width="595" height="842">
+  <title>Funtoco FY2025 Impact Report — 04 KPI / Track Record Chapter Background</title>
+  <desc>Off-white #f2f2f2 / Yellow left stripe / Isometric grid / Bar chart silhouette / "10" watermark</desc>
+
+  <defs>
+    <!-- Isometric grid (diamond grid) -->
+    <pattern id="iso-grid" x="0" y="0" width="40" height="23" patternUnits="userSpaceOnUse">
+      <path d="M 0 11.5 L 20 0 L 40 11.5 L 20 23 Z"
+            fill="none" stroke="#333333" stroke-width="0.3"/>
+    </pattern>
+    <!-- "10" watermark text repeated as pattern -->
+    <pattern id="ten-watermark" x="0" y="0" width="120" height="80" patternUnits="userSpaceOnUse">
+      <text x="10" y="55" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="700"
+            fill="#010101" opacity="0.03" transform="rotate(-10 60 40)">10</text>
+    </pattern>
+    <clipPath id="page-04">
+      <rect width="595" height="842"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base: off-white -->
+  <rect width="595" height="842" fill="#f2f2f2"/>
+
+  <!-- Isometric grid at 4% opacity -->
+  <rect width="595" height="842" fill="url(#iso-grid)" opacity="0.04" clip-path="url(#page-04)"/>
+
+  <!-- "10" watermark pattern at 3% opacity -->
+  <rect width="595" height="842" fill="url(#ten-watermark)" opacity="1" clip-path="url(#page-04)"/>
+
+  <!-- Left yellow stripe: 8px wide, full height -->
+  <rect x="0" y="0" width="8" height="842" fill="#FFD338"/>
+
+  <!-- Abstract bar chart silhouette: upper-right, light grey #dedede at 6% opacity -->
+  <!-- Just simple bar shapes, no axes or numbers -->
+  <rect x="360" y="80" width="34" height="180" fill="#dedede" opacity="0.06" rx="1"/>
+  <rect x="404" y="140" width="34" height="120" fill="#dedede" opacity="0.06" rx="1"/>
+  <rect x="448" y="50" width="34" height="210" fill="#dedede" opacity="0.06" rx="1"/>
+  <rect x="492" y="110" width="34" height="150" fill="#dedede" opacity="0.06" rx="1"/>
+  <rect x="536" y="70" width="34" height="190" fill="#dedede" opacity="0.06" rx="1"/>
+
+  <!-- Slightly darker bar outlines for depth -->
+  <rect x="360" y="80" width="34" height="180" fill="none" stroke="#dedede" stroke-width="0.4" opacity="0.10" rx="1"/>
+  <rect x="404" y="140" width="34" height="120" fill="none" stroke="#dedede" stroke-width="0.4" opacity="0.10" rx="1"/>
+  <rect x="448" y="50" width="34" height="210" fill="none" stroke="#dedede" stroke-width="0.4" opacity="0.10" rx="1"/>
+  <rect x="492" y="110" width="34" height="150" fill="none" stroke="#dedede" stroke-width="0.4" opacity="0.10" rx="1"/>
+  <rect x="536" y="70" width="34" height="190" fill="none" stroke="#dedede" stroke-width="0.4" opacity="0.10" rx="1"/>
+
+  <!-- Subtle horizontal reference line below bars -->
+  <line x1="340" y1="260" x2="595" y2="260" stroke="#dedede" stroke-width="0.5" opacity="0.30"/>
+</svg>

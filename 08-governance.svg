@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" width="595" height="842">
+  <title>Funtoco FY2025 Impact Report — 08 Governance &amp; Systems Chapter Background</title>
+  <desc>White / Fine graph-paper grid / Isometric 3D cube wireframes / Left vertical dark stripe</desc>
+
+  <defs>
+    <!-- Graph paper grid: fine light grey -->
+    <pattern id="graph-paper" x="0" y="0" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#333333" stroke-width="0.25"/>
+    </pattern>
+    <clipPath id="page-08">
+      <rect width="595" height="842"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base: white -->
+  <rect width="595" height="842" fill="#ffffff"/>
+
+  <!-- Fine geometric grid (graph paper) at 5% opacity -->
+  <rect width="595" height="842" fill="url(#graph-paper)" opacity="0.05" clip-path="url(#page-08)"/>
+
+  <!-- Isometric 3D cube wireframes at 4% opacity -->
+  <!-- Cube 1 (upper-right area) -->
+  <!-- Top face: rhombus -->
+  <polygon points="420,100 470,72 520,100 470,128"
+           fill="none" stroke="#333333" stroke-width="0.5" opacity="0.04" clip-path="url(#page-08)"/>
+  <!-- Left face: parallelogram -->
+  <polygon points="420,100 470,128 470,200 420,172"
+           fill="none" stroke="#333333" stroke-width="0.5" opacity="0.04" clip-path="url(#page-08)"/>
+  <!-- Right face: parallelogram -->
+  <polygon points="470,128 520,100 520,172 470,200"
+           fill="none" stroke="#333333" stroke-width="0.5" opacity="0.04" clip-path="url(#page-08)"/>
+
+  <!-- Cube 2 (smaller, offset) -->
+  <polygon points="490,200 525,181 560,200 525,219"
+           fill="none" stroke="#333333" stroke-width="0.4" opacity="0.04" clip-path="url(#page-08)"/>
+  <polygon points="490,200 525,219 525,270 490,251"
+           fill="none" stroke="#333333" stroke-width="0.4" opacity="0.04" clip-path="url(#page-08)"/>
+  <polygon points="525,219 560,200 560,251 525,270"
+           fill="none" stroke="#333333" stroke-width="0.4" opacity="0.04" clip-path="url(#page-08)"/>
+
+  <!-- Cube 3 (right, lower) -->
+  <polygon points="380,280 430,252 480,280 430,308"
+           fill="none" stroke="#333333" stroke-width="0.45" opacity="0.04" clip-path="url(#page-08)"/>
+  <polygon points="380,280 430,308 430,380 380,352"
+           fill="none" stroke="#333333" stroke-width="0.45" opacity="0.04" clip-path="url(#page-08)"/>
+  <polygon points="430,308 480,280 480,352 430,380"
+           fill="none" stroke="#333333" stroke-width="0.45" opacity="0.04" clip-path="url(#page-08)"/>
+
+  <!-- Left-side vertical dark stripe: 4px, #010101, index marker effect -->
+  <rect x="0" y="0" width="4" height="842" fill="#010101"/>
+
+  <!-- Subtle second thin stripe (creates depth) -->
+  <line x1="10" y1="0" x2="10" y2="842" stroke="#010101" stroke-width="0.5" opacity="0.12"/>
+
+  <!-- Horizontal division at silver ratio for text area -->
+  <line x1="4" y1="595" x2="595" y2="595" stroke="#333333" stroke-width="0.3" opacity="0.08"/>
+</svg>

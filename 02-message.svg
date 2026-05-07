@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595 842" width="595" height="842">
+  <title>Funtoco FY2025 Impact Report — 02 Message Chapter Background</title>
+  <desc>Dark #212121 / Concentric arcs off-center right / Single long diagonal / Bottom-left clean</desc>
+
+  <defs>
+    <clipPath id="page-02">
+      <rect width="595" height="842"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base: very dark near-black -->
+  <rect width="595" height="842" fill="#212121"/>
+
+  <!-- Concentric circular arcs — off-center to the right, hairline, 6% opacity -->
+  <!-- Center point: roughly (480, 340) — upper-right area -->
+  <circle cx="480" cy="340" r="160" fill="none" stroke="#fcfcfc" stroke-width="0.4" opacity="0.06" clip-path="url(#page-02)"/>
+  <circle cx="480" cy="340" r="240" fill="none" stroke="#fcfcfc" stroke-width="0.4" opacity="0.06" clip-path="url(#page-02)"/>
+  <circle cx="480" cy="340" r="330" fill="none" stroke="#fcfcfc" stroke-width="0.35" opacity="0.05" clip-path="url(#page-02)"/>
+
+  <!-- Single long diagonal line: lower-left to upper-right -->
+  <!-- From (0, 700) to (595, 80) -->
+  <line x1="0" y1="720" x2="595" y2="60" stroke="#fcfcfc" stroke-width="0.5" opacity="0.12" clip-path="url(#page-02)"/>
+
+  <!-- Subtle second diagonal (parallel, offset) -->
+  <line x1="0" y1="842" x2="595" y2="182" stroke="#fcfcfc" stroke-width="0.3" opacity="0.07" clip-path="url(#page-02)"/>
+
+  <!-- Bottom-left clean area: no additional elements in lower-left quadrant -->
+  <!-- (Just a very faint boundary suggestion) -->
+  <line x1="0" y1="640" x2="200" y2="640" stroke="#fcfcfc" stroke-width="0.3" opacity="0.05"/>
+</svg>
